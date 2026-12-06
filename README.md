@@ -11,10 +11,7 @@ RSS feeds, using the Python standard library only (Python 3.8+).
 
 ## About
 
-My final-year graduation project: a small, practical tool for following
-public discussion without drowning in noise. I build with Grok Bot every
-day, and I'm applying to Grok for Builders so I can keep building with
-Grok's help.
+My graduation project: a small, practical tool that helps users easily take part in public discussion in noisy environments.
 
 ## What it does
 
